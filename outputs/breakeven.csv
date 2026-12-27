@@ -1,0 +1,13 @@
+scenario,cm_before_store,current_orders,breakeven_orders,uplift_needed_pct
+"Actual, all night",48.71,32.7,47.2,44
+"Actual, Bengaluru",49.39,45.0,46.6,4
+"Actual, Gurugram",47.68,23.4,48.2,106
+"Actual, Hyderabad",49.65,22.6,46.3,105
+"Actual, Mumbai",48.01,40.1,47.9,20
+"Actual, control arm",61.99,n/a,37.1,n/a
+"Actual, free_delivery arm",37.26,n/a,61.7,n/a
+Static: everyone pays ₹25,62.13,32.7,37.0,13
+Static: everyone pays ₹15,52.13,32.7,44.1,35
+Static: everyone pays ₹0,37.13,32.7,61.9,89
+"Static: ₹25 fee, no NIGHT15",64.52,32.7,35.6,9
+"Actual, less refunds in full",35.79,32.7,64.3,96
